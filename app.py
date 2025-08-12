@@ -4,10 +4,16 @@ from flask import Flask, jsonify, request
 
 app = Flask(__name__)
 
-# TODO: Define mock data for a list of products
-# Example: Each product should have id, name, price, and category
+# Mock product data
+data = [
+    {"id": 1, "name": "Laptop", "price": 899.99, "category": "electronics"},
+    {"id": 2, "name": "Book", "price": 14.99, "category": "books"},
+    {"id": 3, "name": "Desk", "price": 199.99, "category": "furniture"},
+]
 
-# TODO: Implement a homepage route that returns a JSON welcome message
+@app.route('/')
+def index():
+    return "Welcome"
 
 # TODO: Implement GET /products to return all products or filter by category
 
